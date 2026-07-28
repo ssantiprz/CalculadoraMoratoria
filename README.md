@@ -18,3 +18,9 @@ Todas las reglas se editan exclusivamente en `src/config/moratoriaConfig.ts`: ra
 ## Privacidad e impresión
 
 No existe backend, autenticación ni persistencia de las deudas. **Imprimir simulación** y **Guardar como PDF** abren el diálogo nativo del navegador; la hoja de impresión incluye la alternativa seleccionada y omite controles e información innecesaria.
+
+## Publicación en GitHub Pages
+
+Vite utiliza la ruta base `/CalculadoraMoratoria/`. Cada envío a la rama `main` ejecuta `.github/workflows/deploy.yml`, compila el código fuente y publica `dist` mediante GitHub Actions. La aplicación queda disponible en <https://ssantiprz.github.io/CalculadoraMoratoria/>.
+
+En la configuración del repositorio, **Settings > Pages > Build and deployment** debe tener seleccionado **Source: GitHub Actions**.
