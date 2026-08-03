@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-
   workflow_dispatch:
 
 permissions:
@@ -22,18 +21,16 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
 
       - name: Install dependencies
-        # El primer comando permite desplegar incluso en la publicación inicial,
-        # cuando el repositorio remoto todavía no cuenta con un lockfile.
-        run: npm install --package-lock-only && npm ci
+        run: npm ci
 
       - name: Build
         run: npm run build
