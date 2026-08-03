@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.log
+
+# package-lock.json is intentionally versioned for reproducible npm ci installs.
